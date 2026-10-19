@@ -3,9 +3,9 @@
   "latest": "1.11",
   "channels": {
     "1.11": {
-      "version": "1.11.0",
-      "url": "https://github.com/stoxello/Eliocraft-Releases/releases/download/client-v1.11.0/Eliocraft-1.11.0-win-x64.zip",
-      "sha256Url": "https://github.com/stoxello/Eliocraft-Releases/releases/download/client-v1.11.0/Eliocraft-1.11.0-win-x64.zip.sha256",
+      "version": "1.11.2",
+      "url": "https://github.com/stoxello/Eliocraft-Releases/releases/download/client-v1.11.2/Eliocraft-1.11.2-win-x64.zip",
+      "sha256Url": "https://github.com/stoxello/Eliocraft-Releases/releases/download/client-v1.11.2/Eliocraft-1.11.2-win-x64.zip.sha256",
       "executable": "Eliocraft.exe"
     },
     "1.10": {
