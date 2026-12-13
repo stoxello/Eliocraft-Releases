@@ -1,9 +1,21 @@
-# Eliocraft Releases
+# Eliocraft Classic (MonoGame)
 
-Public distribution hub for the Eliocraft game client and launcher.
-Compiled binaries are attached to GitHub Releases; this repository holds only
-distribution metadata, including the `client-versions.json` catalog the launcher
-uses to find and install clients. There is no game source here.
+Eliocraft Classic runs on MonoGame. The launcher and game downloads in
+this repository are for **Eliocraft Classic**. The new edition of Eliocraft
+is being developed in Unity.
+
+Eliocraft Classic is no longer available from the Microsoft Store. You can
+still install it with the Windows launcher from GitHub.
+
+## Quick start
+
+1. Open [GitHub Releases](https://github.com/stoxello/Eliocraft-Releases/releases)
+   and find the latest release tagged `launcher-v` followed by a version number.
+2. Under **Assets**, download `Eliocraft-Launcher-<version>-win-x64.zip`.
+3. Extract the ZIP and run `Eliocraft.Launcher.exe`. The launcher downloads
+   the latest compatible client and starts Eliocraft Classic.
+
+Or download a specific **client** ZIP directly and run `Eliocraft.exe`.
 
 ## What you get
 
@@ -14,15 +26,6 @@ uses to find and install clients. There is no game source here.
   `Eliocraft-Launcher-<version>-win-x64.zip` plus a `.sha256` checksum.
 - **`client-versions.json`** — the catalog mapping each network protocol line to
   the newest compatible client patch release.
-
-## Quick start
-
-1. Download the latest **launcher** from the
-   [Releases](https://github.com/stoxello/Eliocraft-Releases/releases) page.
-2. Run it. The launcher reads `client-versions.json`, downloads the newest
-   client for your protocol line, and starts the game.
-
-Or download a specific **client** ZIP directly and run `Eliocraft.exe`.
 
 ## System requirements
 
@@ -43,9 +46,6 @@ The launcher is the stable entry point for versioned clients:
   `file:` catalog URL).
 - When a client is incompatible with a selected server, the launcher starts the
   correct version and the game hands back to it automatically.
-
- 
- 
 
 ## Verifying downloads
 
